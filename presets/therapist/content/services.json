@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "description": "[Services, session fees and insurance information.]"
+  },
+  "sections": [
+    {
+      "type": "page_title",
+      "eyebrow": "Services & fees",
+      "heading": "How we can work together",
+      "text": "",
+      "tone": "plain"
+    },
+    {
+      "type": "cards",
+      "heading": "",
+      "items": [
+        {
+          "title": "Individual therapy",
+          "text": "[50-minute sessions, in person or by telehealth.]\n\n**[$150] per session**"
+        },
+        {
+          "title": "Couples therapy",
+          "text": "[75-minute sessions for partners who want to rebuild trust and communication.]\n\n**[$190] per session**"
+        },
+        {
+          "title": "Telehealth",
+          "text": "[Secure video sessions for anyone in Oregon.]"
+        }
+      ],
+      "tone": "plain"
+    },
+    {
+      "type": "faq",
+      "heading": "Common questions",
+      "items": [
+        {
+          "question": "Do you take insurance?",
+          "answer": "[I’m in network with … / I’m an out-of-network provider and can give you a superbill to submit for reimbursement.]"
+        },
+        {
+          "question": "What happens in the first session?",
+          "answer": "[We talk about what brings you in, what you hope will change, and whether we’re a good fit.]"
+        },
+        {
+          "question": "What is your cancellation policy?",
+          "answer": "[Please give 24 hours’ notice. Late cancellations are charged the full session fee.]"
+        },
+        {
+          "question": "Good Faith Estimate",
+          "answer": "Under the No Surprises Act, if you aren’t using insurance you have the right to receive a Good Faith Estimate of expected costs. Ask for one any time."
+        }
+      ],
+      "tone": "tinted"
+    },
+    {
+      "type": "cta",
+      "heading": "Questions about fees?",
+      "text": "",
+      "button": {
+        "label": "Contact me",
+        "url": "/contact"
+      },
+      "tone": "accent"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "name": "[Practice name]",
+  "legal_name": "",
+  "tagline": "[Counseling for adults and couples in Bend, Oregon]",
+  "description": "[Practice name] offers [individual and couples counseling] in [Bend, Oregon] and by telehealth.",
+  "url": "https://[example.com]",
+  "niche": "therapist",
+  "schema_type": "MedicalBusiness",
+  "logo": "",
+  "favicon": "/assets/favicon.svg",
+  "apple_touch_icon": "",
+  "og_image": "",
+  "theme_color": "#f6f2ec",
+  "fonts": {
+    "google_url": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap"
+  },
+  "header_cta": {
+    "label": "Book a free consult",
+    "url": "/contact"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "file": "index.html",
+      "nav": "Home",
+      "content": "content/home.json"
+    },
+    {
+      "path": "/about",
+      "file": "about.html",
+      "nav": "About",
+      "content": "content/about.json"
+    },
+    {
+      "path": "/services",
+      "file": "services.html",
+      "nav": "Services & fees",
+      "content": "content/services.json"
+    },
+    {
+      "path": "/contact",
+      "file": "contact.html",
+      "nav": "Contact",
+      "content": "content/contact.json"
+    },
+    {
+      "path": "/404",
+      "file": "404.html",
+      "nav": "",
+      "content": "content/404.json",
+      "noindex": true,
+      "editable": false
+    }
+  ],
+  "form": {
+    "action": "",
+    "honeypot": "_gotcha",
+    "hidden": {
+      "_subject": "New message from the website"
+    },
+    "topics": [],
+    "note": "Please don’t include health details or anything private here. This form is for scheduling questions; we’ll talk about the rest by phone or in session.",
+    "success_message": "Thank you. I’ll reply within [two business days].",
+    "submit_label": "Send message"
+  },
+  "cms": {
+    "repo": "pmcdill/[repo-name]",
+    "branch": "main",
+    "auth_base_url": "https://pmcdill-site-auth.vercel.app",
+    "section_types": [
+      "hero",
+      "page_title",
+      "text",
+      "cards",
+      "people",
+      "faq",
+      "cta",
+      "booking",
+      "contact"
+    ]
+  },
+  "credit": {
+    "label": "",
+    "url": ""
+  }
+}

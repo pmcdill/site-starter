@@ -1,0 +1,91 @@
+{
+  "meta": {},
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "[Bend, Oregon]",
+      "heading": "[Clear answers and fewer surprises.]",
+      "text": "[One sentence on who you help and what changes for them.]",
+      "image": "",
+      "image_alt": "",
+      "primary": {
+        "label": "Contact us",
+        "url": "/contact"
+      },
+      "secondary": {
+        "label": "Our services",
+        "url": "/services"
+      },
+      "tone": "plain"
+    },
+    {
+      "type": "cards",
+      "eyebrow": "Services",
+      "heading": "[How we help]",
+      "intro": "",
+      "items": [
+        {
+          "title": "[Service one]",
+          "text": "[One or two sentences.]",
+          "link": {
+            "label": "Learn more",
+            "url": "/services"
+          }
+        },
+        {
+          "title": "[Service two]",
+          "text": "[One or two sentences.]",
+          "link": {
+            "label": "Learn more",
+            "url": "/services"
+          }
+        },
+        {
+          "title": "[Service three]",
+          "text": "[One or two sentences.]",
+          "link": {
+            "label": "Learn more",
+            "url": "/services"
+          }
+        }
+      ],
+      "tone": "tinted"
+    },
+    {
+      "type": "text",
+      "eyebrow": "About us",
+      "heading": "[A local office that knows your name]",
+      "body": "[Two or three sentences about the business, how long it has served the area and what clients can expect.]",
+      "image": "",
+      "image_alt": "",
+      "image_side": "right",
+      "button": {
+        "label": "Meet the team",
+        "url": "/about"
+      },
+      "tone": "plain"
+    },
+    {
+      "type": "testimonials",
+      "heading": "What clients say",
+      "items": [
+        {
+          "quote": "[Client quote]",
+          "name": "[Client name]",
+          "detail": ""
+        }
+      ],
+      "tone": "tinted"
+    },
+    {
+      "type": "cta",
+      "heading": "[Ready to get started?]",
+      "text": "",
+      "button": {
+        "label": "Contact us",
+        "url": "/contact"
+      },
+      "tone": "accent"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "description": "[Contact the practice or book a free consultation.]"
+  },
+  "sections": [
+    {
+      "type": "page_title",
+      "eyebrow": "Contact",
+      "heading": "Let’s talk",
+      "text": "[The easiest first step is a free 15-minute phone consult.]",
+      "tone": "plain"
+    },
+    {
+      "type": "contact",
+      "heading": "",
+      "text": "If you’re in crisis, call or text **988** (Suicide & Crisis Lifeline) or call 911. This form isn’t monitored around the clock.",
+      "show_form": true,
+      "show_hours": true,
+      "show_address": true,
+      "map_embed_url": "",
+      "tone": "plain"
+    }
+  ]
+}

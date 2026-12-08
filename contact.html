@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<!-- cms:head:start -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — [Business name]</title>
+<meta name="description" content="[Contact details, hours and directions.]">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="[Business name]">
+<meta property="og:title" content="Contact — [Business name]">
+<meta property="og:description" content="[Contact details, hours and directions.]">
+<link rel="canonical" href="https://[example.com]/contact">
+<meta property="og:url" content="https://[example.com]/contact">
+<link rel="icon" href="/assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;family=Inter:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/custom.css">
+<script src="/js/site.js" defer></script>
+<!-- cms:head:end -->
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<!-- cms:header:start -->
+<header class="nav">
+<div class="wrap nav-in">
+<a class="brand" href="/"><span class="brand-name">[Business name]</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"><span class="visually-hidden">Menu</span><span class="bars" aria-hidden="true"></span></button>
+<div class="nav-menu" id="nav-menu">
+<nav class="nav-links" aria-label="Main">
+<a href="/">Home</a>
+<a href="/about">About</a>
+<a href="/services">Services</a>
+<a href="/contact" aria-current="page">Contact</a>
+</nav>
+<a class="nav-phone" href="tel:+15415550100">[541-555-0100]</a>
+<a class="btn btn-primary btn-sm" href="/contact">Contact us</a>
+</div>
+</div>
+</header>
+<!-- cms:header:end -->
+<main id="main">
+<!-- cms:sections:start -->
+<section class="sec page-head tone-plain">
+<div class="wrap">
+<p class="eyebrow">Contact</p>
+<h1 class="display">Get in touch</h1>
+
+</div>
+</section>
+<section class="sec contact tone-plain" aria-labelledby="s1">
+<div class="wrap contact-in">
+<div><div class="contact-info">
+<p class="contact-line"><span class="label">Phone</span><a href="tel:+15415550100">[541-555-0100]</a></p>
+<p class="contact-line"><span class="label">Email</span><a href="mailto:[hello@example.com]">[hello@example.com]</a></p>
+<p class="contact-line"><span class="label">Address</span><span>[123 Main St] [Bend], [OR] [97701]</span></p>
+<p class="contact-line"><span class="label">Serving</span><span>[Central Oregon]</span></p>
+<div class="hours"><span class="label">Hours</span><dl><div><dt>Mon–Fri</dt><dd>[9am–5pm]</dd></div></dl></div>
+</div></div>
+<form class="form" id="contact-form" action="" data-unconnected method="POST" data-success="Thanks! We’ll reply within [one business day].">
+<input type="hidden" name="_subject" value="New message from the website">
+<div class="field"><label for="f-name">Name <span class="req">(required)</span></label><input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err"><p class="field-error" id="f-name-err" hidden></p></div>
+<div class="field"><label for="f-email">Email <span class="req">(required)</span></label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err"><p class="field-error" id="f-email-err" hidden></p></div>
+<div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+<div class="field field-wide"><label for="f-message">Message <span class="req">(required)</span></label><textarea id="f-message" name="message" rows="5" required aria-describedby="f-message-err f-note"></textarea><p class="field-error" id="f-message-err" hidden></p></div>
+<div class="hp" aria-hidden="true"><label for="f-hp">Leave this empty</label><input id="f-hp" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+<div class="field-wide"><button class="btn btn-primary" type="submit">Send message</button></div>
+<p class="form-status field-wide" role="status" aria-live="polite"></p>
+</form>
+</div>
+</section>
+<!-- cms:sections:end -->
+</main>
+<!-- cms:footer:start -->
+<footer class="footer">
+<div class="wrap footer-in">
+<div class="footer-brand">
+<p class="footer-name">[Business name]</p>
+<p>[Accounting and tax services in Bend, Oregon]</p>
+</div>
+<div class="footer-contact">
+<a href="tel:+15415550100">[541-555-0100]</a>
+<a href="mailto:[hello@example.com]">[hello@example.com]</a>
+<span>[123 Main St], [Bend], [OR]</span>
+<span>Serving [Central Oregon]</span>
+</div>
+<nav class="footer-links" aria-label="Footer">
+<a href="/">Home</a>
+<a href="/about">About</a>
+<a href="/services">Services</a>
+<a href="/contact">Contact</a>
+
+</nav>
+</div>
+<div class="wrap footer-legal">
+<span>© 2026 [Business name]</span>
+
+</div>
+</footer>
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+<div class="lb-bar"><p class="lb-count" aria-live="polite"></p><button type="button" class="lb-close" aria-label="Close">×</button></div>
+<div class="lb-stage"><button type="button" class="lb-prev" aria-label="Previous photo">‹</button><div class="lb-photo"></div><button type="button" class="lb-next" aria-label="Next photo">›</button></div>
+</dialog>
+<!-- cms:footer:end -->
+</body>
+</html>

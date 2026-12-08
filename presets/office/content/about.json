@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "description": "[About the business and team.]"
+  },
+  "sections": [
+    {
+      "type": "page_title",
+      "eyebrow": "About",
+      "heading": "[About Business name]",
+      "text": "[Short history and mission.]",
+      "tone": "plain"
+    },
+    {
+      "type": "people",
+      "eyebrow": "Our team",
+      "heading": "The people you’ll work with",
+      "items": [
+        {
+          "name": "[Name]",
+          "role": "[Role]",
+          "bio": "[Short bio.]",
+          "photo": "",
+          "photo_alt": ""
+        },
+        {
+          "name": "[Name]",
+          "role": "[Role]",
+          "bio": "[Short bio.]",
+          "photo": "",
+          "photo_alt": ""
+        },
+        {
+          "name": "[Name]",
+          "role": "[Role]",
+          "bio": "[Short bio.]",
+          "photo": "",
+          "photo_alt": ""
+        }
+      ],
+      "tone": "plain"
+    },
+    {
+      "type": "cta",
+      "heading": "Questions?",
+      "text": "",
+      "button": {
+        "label": "Contact us",
+        "url": "/contact"
+      },
+      "tone": "accent"
+    }
+  ]
+}

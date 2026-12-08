@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "description": "[About the therapist: background, training and approach.]"
+  },
+  "sections": [
+    {
+      "type": "page_title",
+      "eyebrow": "About",
+      "heading": "[Hi, I’m First Name.]",
+      "text": "",
+      "tone": "plain"
+    },
+    {
+      "type": "people",
+      "heading": "",
+      "items": [
+        {
+          "name": "[Full Name, LPC]",
+          "role": "[Licensed Professional Counselor]",
+          "bio": "[A few paragraphs in first person: why they became a therapist, who they work best with, what sessions are like.]",
+          "photo": "",
+          "photo_alt": ""
+        }
+      ],
+      "tone": "plain"
+    },
+    {
+      "type": "text",
+      "eyebrow": "Training",
+      "heading": "Education & credentials",
+      "body": "- [MA, Clinical Mental Health Counseling, University]\n- [Licensed Professional Counselor, Oregon #C0000]\n- [Trained in EMDR / Gottman Method / CBT]",
+      "tone": "tinted"
+    },
+    {
+      "type": "cta",
+      "heading": "Ready to talk?",
+      "text": "",
+      "button": {
+        "label": "Get in touch",
+        "url": "/contact"
+      },
+      "tone": "accent"
+    }
+  ]
+}

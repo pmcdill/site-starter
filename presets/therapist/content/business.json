@@ -1,0 +1,24 @@
+{
+  "phone": "[541-555-0100]",
+  "email": "[hello@example.com]",
+  "address": {
+    "street": "[123 Main St]",
+    "city": "[Bend]",
+    "region": "[OR]",
+    "postal": "[97701]"
+  },
+  "service_area": "[Central Oregon]",
+  "license": "[Licensed Professional Counselor, OR #C0000]",
+  "booking_url": "",
+  "hours": [
+    {
+      "days": "Mon–Thu",
+      "time": "[9am–6pm]"
+    },
+    {
+      "days": "Fri",
+      "time": "[9am–1pm]"
+    }
+  ],
+  "social": []
+}

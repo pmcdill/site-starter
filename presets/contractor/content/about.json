@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "description": "[About the company and owner.]"
+  },
+  "sections": [
+    {
+      "type": "page_title",
+      "eyebrow": "About",
+      "heading": "[A small crew that does it right]",
+      "text": "",
+      "tone": "plain"
+    },
+    {
+      "type": "people",
+      "heading": "",
+      "items": [
+        {
+          "name": "[Owner name]",
+          "role": "[Owner]",
+          "bio": "[Background, years in the trade, why they started the company.]",
+          "photo": "",
+          "photo_alt": ""
+        }
+      ],
+      "tone": "plain"
+    },
+    {
+      "type": "cta",
+      "heading": "Let’s talk about your project",
+      "text": "",
+      "button": {
+        "label": "Get an estimate",
+        "url": "/contact"
+      },
+      "tone": "accent"
+    }
+  ]
+}

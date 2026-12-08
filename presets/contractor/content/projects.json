@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "description": "[Photos of recent remodels.]"
+  },
+  "sections": [
+    {
+      "type": "page_title",
+      "eyebrow": "Projects",
+      "heading": "Recent work",
+      "text": "",
+      "tone": "plain"
+    },
+    {
+      "type": "gallery",
+      "heading": "[Kitchen remodel, NW Bend]",
+      "intro": "[One or two sentences about the project.]",
+      "photos": [],
+      "tone": "plain"
+    },
+    {
+      "type": "testimonials",
+      "heading": "",
+      "items": [
+        {
+          "quote": "[Client quote]",
+          "name": "[Client name]",
+          "detail": "[Project]"
+        }
+      ],
+      "tone": "tinted"
+    }
+  ]
+}

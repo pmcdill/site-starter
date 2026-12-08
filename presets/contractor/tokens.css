@@ -1,0 +1,55 @@
+/* Brand tokens for this site. base.css uses only these variables.
+   Change colours here, then run: node scripts/check.mjs (it checks contrast). */
+:root {
+  /* Colours */
+  --color-bg: #f3f0ea;
+  --color-surface: #fbfaf7;          /* cards, form, quotes */
+  --color-tint: #e6e0d5;             /* "Tinted" sections */
+  --color-text: #1f1c19;
+  --color-text-muted: #57504a;
+  --color-heading: #1f1c19;
+  --color-eyebrow: #9a4423;
+  --color-link: #97411f;
+  --color-link-hover: #7c3418;
+  --color-primary: #97411f;          /* main buttons */
+  --color-primary-hover: #7c3418;
+  --color-on-primary: #ffffff;
+  --color-accent: #24211e;        /* "Accent colour" sections */
+  --color-on-accent: #f3f0ea;
+  --color-footer: #1a1816;
+  --color-on-footer: #ece7df;
+  --color-border: #d6cec1;
+  --color-input-border: #8b847b;
+  --color-error: #a32a1c;
+  --color-focus: #97411f;
+  --color-nav: color-mix(in srgb, #f3f0ea 88%, transparent);
+
+  /* Type (load web fonts with fonts.google_url in site.json, or self-host with @font-face here) */
+  --font-heading: "Oswald", Impact, sans-serif;
+  --font-body: "Source Sans 3", system-ui, sans-serif;
+  --font-button: var(--font-body);
+  --font-nav: var(--font-body);
+  --font-quote: var(--font-body);
+  --heading-weight: 600;
+  --heading-case: uppercase;
+  --heading-tracking: 0.01em;
+  --button-case: uppercase;
+  --button-tracking: 0.08em;
+  --nav-case: uppercase;
+  --nav-tracking: 0.06em;
+  --size-display: clamp(40px, 6vw, 68px);
+  --size-h2: clamp(30px, 3.6vw, 44px);
+  --size-h3: 22px;
+  --size-lead: clamp(19px, 1.6vw, 22px);
+  --size-body: 18px;
+
+  /* Shape and layout */
+  --radius: 3px;
+  --radius-lg: 6px;
+  --radius-btn: 3px;
+  --logo-height: 40px;
+  --max: 1200px;
+  --max-narrow: 760px;
+  --gutter: clamp(20px, 4vw, 40px);
+  --section-y: clamp(56px, 8vw, 112px);
+}

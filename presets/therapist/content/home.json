@@ -1,0 +1,67 @@
+{
+  "meta": {},
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "[Counseling in Bend, Oregon and online]",
+      "heading": "[A steady place to work through what’s hard.]",
+      "text": "[I help adults and couples with anxiety, life transitions and relationship strain, at a pace that feels manageable.]",
+      "image": "",
+      "image_alt": "",
+      "primary": {
+        "label": "Book a free 15-minute consult",
+        "url": "/contact"
+      },
+      "secondary": {
+        "label": "About my approach",
+        "url": "/about"
+      },
+      "tone": "plain"
+    },
+    {
+      "type": "cards",
+      "eyebrow": "How I can help",
+      "heading": "[What people come to me for]",
+      "intro": "",
+      "items": [
+        {
+          "title": "[Anxiety & stress]",
+          "text": "[Practical tools for the racing thoughts, plus the space to understand where they come from.]"
+        },
+        {
+          "title": "[Relationships]",
+          "text": "[For individuals and couples who want to communicate with less heat and more understanding.]"
+        },
+        {
+          "title": "[Life transitions]",
+          "text": "[New jobs, new parenthood, loss, moves: support while the ground shifts.]"
+        }
+      ],
+      "tone": "tinted"
+    },
+    {
+      "type": "text",
+      "eyebrow": "My approach",
+      "heading": "[Warm, direct and collaborative]",
+      "body": "[Two or three sentences in the therapist’s own voice about how sessions feel and the methods they draw on.]",
+      "image": "",
+      "image_alt": "",
+      "image_side": "right",
+      "button": {
+        "label": "More about me",
+        "url": "/about"
+      },
+      "tone": "plain"
+    },
+    {
+      "type": "cta",
+      "heading": "Not sure where to start?",
+      "text": "A free 15-minute phone call is a low-pressure way to see if we’re a good fit.",
+      "button": {
+        "label": "Book a free consult",
+        "url": "/contact"
+      },
+      "tone": "accent"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "description": "[Remodeling services and how a project works.]"
+  },
+  "sections": [
+    {
+      "type": "page_title",
+      "eyebrow": "Services",
+      "heading": "What we build",
+      "text": "",
+      "tone": "plain"
+    },
+    {
+      "type": "cards",
+      "heading": "",
+      "items": [
+        {
+          "title": "Kitchen remodels",
+          "text": "[Scope, typical timeline, what’s included.]"
+        },
+        {
+          "title": "Bathroom remodels",
+          "text": "[Scope, typical timeline, what’s included.]"
+        },
+        {
+          "title": "Additions",
+          "text": "[Scope, typical timeline, what’s included.]"
+        },
+        {
+          "title": "Finish carpentry",
+          "text": "[Built-ins, trim, doors and stairs.]"
+        }
+      ],
+      "tone": "plain"
+    },
+    {
+      "type": "text",
+      "eyebrow": "How it works",
+      "heading": "Our process",
+      "body": "- **Walkthrough.** We visit, listen and measure.\n- **Written estimate.** A clear scope and price before anything starts.\n- **Build.** One crew, regular updates, a clean site.\n- **Final walkthrough.** We fix anything you notice before we call it done.",
+      "tone": "tinted"
+    },
+    {
+      "type": "cta",
+      "heading": "Get a written estimate",
+      "text": "",
+      "button": {
+        "label": "Contact us",
+        "url": "/contact"
+      },
+      "tone": "accent"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+/* Brand tokens for this site. base.css uses only these variables.
+   Change colours here, then run: node scripts/check.mjs (it checks contrast). */
+:root {
+  /* Colours */
+  --color-bg: #f6f2ec;
+  --color-surface: #fffdf9;          /* cards, form, quotes */
+  --color-tint: #ebe4d9;             /* "Tinted" sections */
+  --color-text: #2c3532;
+  --color-text-muted: #56615c;
+  --color-heading: #22302b;
+  --color-eyebrow: #3f6455;
+  --color-link: #3f6455;
+  --color-link-hover: #2c4a3e;
+  --color-primary: #3f6455;          /* main buttons */
+  --color-primary-hover: #2c4a3e;
+  --color-on-primary: #ffffff;
+  --color-accent: #3f6455;        /* "Accent colour" sections */
+  --color-on-accent: #ffffff;
+  --color-footer: #22302b;
+  --color-on-footer: #eef0ec;
+  --color-border: #d9d0c3;
+  --color-input-border: #8a8f88;
+  --color-error: #a1321f;
+  --color-focus: #3f6455;
+  --color-nav: color-mix(in srgb, #f6f2ec 88%, transparent);
+
+  /* Type (load web fonts with fonts.google_url in site.json, or self-host with @font-face here) */
+  --font-heading: "Fraunces", Georgia, serif;
+  --font-body: "Source Sans 3", system-ui, sans-serif;
+  --font-button: var(--font-body);
+  --font-nav: var(--font-body);
+  --font-quote: var(--font-heading);
+  --heading-weight: 500;
+  --heading-case: none;
+  --heading-tracking: -0.01em;
+  --button-case: none;
+  --button-tracking: 0.01em;
+  --nav-case: none;
+  --nav-tracking: 0;
+  --size-display: clamp(40px, 6vw, 68px);
+  --size-h2: clamp(30px, 3.6vw, 44px);
+  --size-h3: 22px;
+  --size-lead: clamp(19px, 1.6vw, 22px);
+  --size-body: 18px;
+
+  /* Shape and layout */
+  --radius: 6px;
+  --radius-lg: 14px;
+  --radius-btn: 999px;
+  --logo-height: 40px;
+  --max: 1200px;
+  --max-narrow: 760px;
+  --gutter: clamp(20px, 4vw, 40px);
+  --section-y: clamp(56px, 8vw, 112px);
+}

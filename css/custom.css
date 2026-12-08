@@ -1,0 +1,3 @@
+/* Site-specific styles for this client. Loaded after base.css, and never overwritten by update-core.
+   Use the variables from tokens.css. Keep overrides small; if something is useful for every site,
+   add it to base.css in the starter instead. */

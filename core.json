@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "files": [
+    "css/base.css",
+    "js/site.js",
+    "scripts/build.mjs",
+    "scripts/check.mjs",
+    "scripts/apply-preset.mjs",
+    "scripts/update-core.mjs",
+    "admin/index.html"
+  ]
+}

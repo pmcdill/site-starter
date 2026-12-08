@@ -1,0 +1,75 @@
+{
+  "name": "[Business name]",
+  "legal_name": "",
+  "tagline": "[Accounting and tax services in Bend, Oregon]",
+  "description": "[Business name] provides [services] for [who] in [Bend, Oregon].",
+  "url": "https://[example.com]",
+  "niche": "office",
+  "schema_type": "ProfessionalService",
+  "logo": "",
+  "favicon": "/assets/favicon.svg",
+  "apple_touch_icon": "",
+  "og_image": "",
+  "theme_color": "#ffffff",
+  "fonts": {
+    "google_url": "https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;600;700&display=swap"
+  },
+  "header_cta": {
+    "label": "Contact us",
+    "url": "/contact"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "file": "index.html",
+      "nav": "Home",
+      "content": "content/home.json"
+    },
+    {
+      "path": "/about",
+      "file": "about.html",
+      "nav": "About",
+      "content": "content/about.json"
+    },
+    {
+      "path": "/services",
+      "file": "services.html",
+      "nav": "Services",
+      "content": "content/services.json"
+    },
+    {
+      "path": "/contact",
+      "file": "contact.html",
+      "nav": "Contact",
+      "content": "content/contact.json"
+    },
+    {
+      "path": "/404",
+      "file": "404.html",
+      "nav": "",
+      "content": "content/404.json",
+      "noindex": true,
+      "editable": false
+    }
+  ],
+  "form": {
+    "action": "",
+    "honeypot": "_gotcha",
+    "hidden": {
+      "_subject": "New message from the website"
+    },
+    "topics": [],
+    "note": "",
+    "success_message": "Thanks! We’ll reply within [one business day].",
+    "submit_label": "Send message"
+  },
+  "cms": {
+    "repo": "pmcdill/[repo-name]",
+    "branch": "main",
+    "auth_base_url": "https://pmcdill-site-auth.vercel.app"
+  },
+  "credit": {
+    "label": "",
+    "url": ""
+  }
+}

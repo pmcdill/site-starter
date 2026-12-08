@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "title": "Page not found"
+  },
+  "sections": [
+    {
+      "type": "not_found",
+      "heading": "Page not found",
+      "text": "That page doesn’t exist or has moved.",
+      "button_label": "Go to the homepage"
+    }
+  ]
+}

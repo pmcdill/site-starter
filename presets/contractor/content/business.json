@@ -1,0 +1,20 @@
+{
+  "phone": "[541-555-0100]",
+  "email": "[hello@example.com]",
+  "address": {
+    "street": "",
+    "city": "[Bend]",
+    "region": "[OR]",
+    "postal": ""
+  },
+  "service_area": "[Central Oregon]",
+  "license": "[Licensed, bonded & insured · CCB #000000]",
+  "booking_url": "",
+  "hours": [
+    {
+      "days": "Mon–Fri",
+      "time": "[7am–4pm]"
+    }
+  ],
+  "social": []
+}

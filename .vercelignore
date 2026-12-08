@@ -1,0 +1,4 @@
+presets/
+.claude/
+node_modules/
+_intake/

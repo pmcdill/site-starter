@@ -1,0 +1,85 @@
+{
+  "meta": {},
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "[Bend, Oregon]",
+      "heading": "[Remodels built right the first time.]",
+      "text": "[Kitchens, baths and additions from a small crew that answers the phone and finishes on schedule.]",
+      "image": "",
+      "image_alt": "",
+      "primary": {
+        "label": "Get an estimate",
+        "url": "/contact"
+      },
+      "secondary": {
+        "label": "See our work",
+        "url": "/projects"
+      },
+      "tone": "plain"
+    },
+    {
+      "type": "cards",
+      "eyebrow": "What we do",
+      "heading": "Services",
+      "intro": "",
+      "items": [
+        {
+          "title": "Kitchens",
+          "text": "[Layouts, cabinetry, counters and lighting, planned around how you cook.]",
+          "link": {
+            "label": "Kitchen remodels",
+            "url": "/services"
+          }
+        },
+        {
+          "title": "Bathrooms",
+          "text": "[Tile, showers and vanities with waterproofing done properly underneath.]",
+          "link": {
+            "label": "Bathroom remodels",
+            "url": "/services"
+          }
+        },
+        {
+          "title": "Additions & carpentry",
+          "text": "[More room, built-ins and trim that match the house.]",
+          "link": {
+            "label": "Additions",
+            "url": "/services"
+          }
+        }
+      ],
+      "tone": "tinted"
+    },
+    {
+      "type": "gallery",
+      "eyebrow": "Recent work",
+      "heading": "Projects",
+      "intro": "",
+      "photos": [],
+      "tone": "plain"
+    },
+    {
+      "type": "testimonials",
+      "heading": "What clients say",
+      "items": [
+        {
+          "quote": "[A short quote from a past client about communication, quality and finishing on time.]",
+          "name": "[Client name]",
+          "detail": "[Kitchen remodel, NW Bend]"
+        }
+      ],
+      "tone": "tinted"
+    },
+    {
+      "type": "cta",
+      "heading": "Planning a project?",
+      "text": "Tell us about it and we’ll set up a walkthrough.",
+      "button": {
+        "label": "Get an estimate",
+        "url": "/contact"
+      },
+      "tone": "accent"
+    }
+  ]
+}

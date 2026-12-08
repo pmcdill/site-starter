@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "description": "[Services and pricing.]"
+  },
+  "sections": [
+    {
+      "type": "page_title",
+      "eyebrow": "Services",
+      "heading": "[What we do]",
+      "text": "",
+      "tone": "plain"
+    },
+    {
+      "type": "cards",
+      "heading": "",
+      "items": [
+        {
+          "title": "[Service one]",
+          "text": "[Details.]"
+        },
+        {
+          "title": "[Service two]",
+          "text": "[Details.]"
+        },
+        {
+          "title": "[Service three]",
+          "text": "[Details.]"
+        }
+      ],
+      "tone": "plain"
+    },
+    {
+      "type": "faq",
+      "heading": "Common questions",
+      "items": [
+        {
+          "question": "[Question]",
+          "answer": "[Answer]"
+        },
+        {
+          "question": "[Question]",
+          "answer": "[Answer]"
+        }
+      ],
+      "tone": "tinted"
+    },
+    {
+      "type": "cta",
+      "heading": "[Ready to get started?]",
+      "text": "",
+      "button": {
+        "label": "Contact us",
+        "url": "/contact"
+      },
+      "tone": "accent"
+    }
+  ]
+}

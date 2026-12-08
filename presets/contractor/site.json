@@ -1,0 +1,89 @@
+{
+  "name": "[Company name]",
+  "legal_name": "[Company name LLC]",
+  "tagline": "[Remodels and custom carpentry in Bend, Oregon]",
+  "description": "[Company name] remodels [kitchens, baths and whole homes] in [Central Oregon].",
+  "url": "https://[example.com]",
+  "niche": "contractor",
+  "schema_type": "GeneralContractor",
+  "logo": "",
+  "favicon": "/assets/favicon.svg",
+  "apple_touch_icon": "",
+  "og_image": "",
+  "theme_color": "#f3f0ea",
+  "fonts": {
+    "google_url": "https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap"
+  },
+  "header_cta": {
+    "label": "Get an estimate",
+    "url": "/contact"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "file": "index.html",
+      "nav": "Home",
+      "content": "content/home.json"
+    },
+    {
+      "path": "/services",
+      "file": "services.html",
+      "nav": "Services",
+      "content": "content/services.json"
+    },
+    {
+      "path": "/projects",
+      "file": "projects.html",
+      "nav": "Projects",
+      "content": "content/projects.json"
+    },
+    {
+      "path": "/about",
+      "file": "about.html",
+      "nav": "About",
+      "content": "content/about.json"
+    },
+    {
+      "path": "/contact",
+      "file": "contact.html",
+      "nav": "Contact",
+      "content": "content/contact.json"
+    },
+    {
+      "path": "/404",
+      "file": "404.html",
+      "nav": "",
+      "content": "content/404.json",
+      "noindex": true,
+      "editable": false
+    }
+  ],
+  "form": {
+    "action": "",
+    "honeypot": "_gotcha",
+    "hidden": {
+      "_subject": "New estimate request"
+    },
+    "topics_label": "Project type",
+    "topics": [
+      "Kitchen",
+      "Bathroom",
+      "Addition",
+      "Whole-home remodel",
+      "Repair",
+      "Other"
+    ],
+    "note": "",
+    "success_message": "Thanks! We’ll follow up within [two business days].",
+    "submit_label": "Request an estimate"
+  },
+  "cms": {
+    "repo": "pmcdill/[repo-name]",
+    "branch": "main",
+    "auth_base_url": "https://pmcdill-site-auth.vercel.app"
+  },
+  "credit": {
+    "label": "",
+    "url": ""
+  }
+}
