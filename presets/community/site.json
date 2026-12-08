@@ -10,6 +10,7 @@
   "favicon": "/assets/favicon.svg",
   "apple_touch_icon": "",
   "og_image": "",
+  "placeholders": true,
   "theme_color": "#faf7f2",
   "fonts": {
     "google_url": "https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap"

@@ -59,7 +59,15 @@ const button = (b, cls = 'btn-primary') => {
 const img = (src, alt, cls = '', extra = '') => src
   ? `<img${cls ? ` class="${cls}"` : ''} src="${esc(src)}" alt="${esc(alt || '')}" loading="lazy" decoding="async"${extra}>`
   : '';
-const placeholder = (label) => `<div class="ph" role="img" aria-label="${esc(label)}"><span>${esc(label)}</span></div>`;
+// Placeholder image: a simple landscape drawn in the site's own colours, labelled with the photo that belongs there.
+// People and gallery sections always show it for missing photos. Hero, text and card images show it only when
+// site.json has "placeholders": true and the content has an empty "image" field (check.mjs blocks launch while it's on).
+const placeholder = (label, cls = '') => `<div class="ph${cls ? ` ${cls}` : ''}" role="img" aria-label="${esc(`Placeholder image: ${label}`)}">
+<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect class="ph-sky" width="400" height="300"/><circle class="ph-sun" cx="300" cy="86" r="30"/><path class="ph-far" d="M0 214 70 150 118 186 192 112 262 178 312 140 400 196V300H0Z"/><path class="ph-near" d="M0 252 92 202 160 238 242 190 322 236 400 214V300H0Z"/></svg>
+<span class="ph-label">${esc(label)}</span>
+</div>`;
+const wantPh = (o) => site.placeholders === true && o && 'image' in o && !o.image;
+const phLabel = (...xs) => `Photo: ${xs.find((x) => x && String(x).trim()) || 'to come'}`;
 const head = (s, id) => `${s.eyebrow ? `<p class="eyebrow">${esc(s.eyebrow)}</p>\n` : ''}${s.heading ? `<h2 class="h2"${id ? ` id="${id}"` : ''}>${esc(s.heading)}</h2>\n` : ''}`;
 const slug = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -95,8 +103,9 @@ const SHELL = `<!doctype html>
 let sectionCount = 0;
 const R = {
   hero(s) {
-    const media = s.image ? `<div class="hero-media">${img(s.image, s.image_alt, '', ' fetchpriority="high"').replace(' loading="lazy"', '')}</div>` : '';
-    return `<section class="sec hero${s.image ? ' has-media' : ''} tone-${s.tone || 'plain'}">
+    const media = s.image ? `<div class="hero-media">${img(s.image, s.image_alt, '', ' fetchpriority="high"').replace(' loading="lazy"', '')}</div>`
+      : wantPh(s) ? `<div class="hero-media">${placeholder(phLabel(s.image_alt, s.heading))}</div>` : '';
+    return `<section class="sec hero${media ? ' has-media' : ''} tone-${s.tone || 'plain'}">
 <div class="wrap hero-in">
 <div class="hero-text">
 ${s.eyebrow ? `<p class="eyebrow">${esc(s.eyebrow)}</p>\n` : ''}<h1 class="display">${esc(s.heading)}</h1>
@@ -116,9 +125,10 @@ ${s.text ? `<div class="lead">${md(s.text)}</div>` : ''}
   },
   text(s) {
     const id = `s${++sectionCount}`;
-    const media = s.image ? `<div class="split-media">${img(s.image, s.image_alt)}</div>` : '';
-    return `<section class="sec text tone-${s.tone || 'plain'}${s.image ? ` split split-${s.image_side === 'left' ? 'left' : 'right'}` : ''}"${s.heading ? ` aria-labelledby="${id}"` : ''}>
-<div class="wrap${s.image ? ' split-in' : ' narrow'}" data-reveal>
+    const media = s.image ? `<div class="split-media">${img(s.image, s.image_alt)}</div>`
+      : wantPh(s) ? `<div class="split-media">${placeholder(phLabel(s.image_alt, s.heading))}</div>` : '';
+    return `<section class="sec text tone-${s.tone || 'plain'}${media ? ` split split-${s.image_side === 'left' ? 'left' : 'right'}` : ''}"${s.heading ? ` aria-labelledby="${id}"` : ''}>
+<div class="wrap${media ? ' split-in' : ' narrow'}" data-reveal>
 <div class="prose">
 ${head(s, id)}${md(s.body)}
 ${button(s.button)}
@@ -130,7 +140,7 @@ ${media}
   cards(s) {
     const id = `s${++sectionCount}`;
     const items = (s.items || []).map((c) => `<article class="card">
-${c.image ? img(c.image, c.image_alt, 'card-img') : ''}<h3 class="h3">${esc(c.title)}</h3>
+${c.image ? img(c.image, c.image_alt, 'card-img') : wantPh(c) ? placeholder(phLabel(c.image_alt, c.title), 'card-img') : ''}<h3 class="h3">${esc(c.title)}</h3>
 ${md(c.text)}
 ${c.link && safeUrl(c.link.url) ? `<a class="card-link" href="${esc(safeUrl(c.link.url))}"${linkAttrs(c.link.url)}>${esc(c.link.label || 'Learn more')}<span aria-hidden="true"> →</span></a>` : ''}
 </article>`).join('\n');
@@ -146,7 +156,7 @@ ${items}
   people(s) {
     const id = `s${++sectionCount}`;
     const items = (s.items || []).map((p) => `<article class="person">
-${p.photo ? img(p.photo, p.photo_alt || p.name, 'person-photo') : placeholder(`Photo of ${p.name || 'team member'}`)}
+${p.photo ? img(p.photo, p.photo_alt || p.name, 'person-photo') : placeholder(p.name ? `Photo of ${p.name}` : 'Team photo')}
 <h3 class="h3">${esc(p.name)}</h3>
 ${p.role ? `<p class="person-role">${esc(p.role)}</p>\n` : ''}${md(p.bio)}
 </article>`).join('\n');

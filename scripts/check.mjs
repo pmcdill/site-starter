@@ -34,6 +34,7 @@ for (const f of contentFiles) walk(JSON.parse(read(f)), '', f);
 // ---------- Setup ----------
 if (!site.url || /example\.com|\[/.test(site.url)) err('site.json → url: set the real domain (https://…).');
 if (!site.cms || !site.cms.repo || /\[/.test(site.cms.repo)) warn('site.json → cms.repo: set the GitHub repo (owner/name) so /admin works.');
+if (site.placeholders === true) (launch ? err : warn)('site.json → placeholders is on: empty image slots show placeholder art. Add the real photos and set it to false.');
 if (!site.og_image) warn('site.json → og_image: add a 1200×630 share image (shown when the link is shared).');
 const usesForm = contentFiles.some((f) => (JSON.parse(read(f)).sections || []).some((s) => s.type === 'contact' && s.show_form !== false && !s.hidden));
 if (usesForm && !(site.form && site.form.action)) err('site.json → form.action: the contact form has nowhere to send. Set a form endpoint (e.g. Formspree) or turn the form off.');
