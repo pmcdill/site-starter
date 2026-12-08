@@ -47,6 +47,16 @@
     revealEls.forEach(function (el) { io.observe(el); });
   }
 
+  /* ---------- Events: hide ones that ended before today (between deploys) ---------- */
+  var d = new Date();
+  var today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  $$('[data-events]').forEach(function (list) {
+    var left = 0;
+    $$('[data-end]', list).forEach(function (ev) { if (ev.dataset.end < today) ev.hidden = true; else left++; });
+    var empty = list.nextElementSibling;
+    if (!left && !$('li:not([data-end])', list) && empty && empty.classList.contains('events-empty')) empty.hidden = false;
+  });
+
   /* ---------- Gallery lightbox ---------- */
   var lb = $('#lightbox');
   var state = null;

@@ -8,7 +8,7 @@ To start a NEW client site from this starter, use the `new-client-site` skill (`
 
 - **`site.json`** is the technical setup: name, domain (`url`), pages (`path`, `file`, `nav` label, `content` file), web fonts, contact-form endpoint, CMS repo, schema.org type, header button. Clients don't edit it.
 - **`content/business.json`** is contact details, hours, address, license line, booking link and social links. Clients edit it in `/admin` ("Business info").
-- **`content/<page>.json`** holds each page's `meta` (title, description) and an ordered list of `sections`. Each section has a `type`: `hero`, `page_title`, `text`, `cards`, `people`, `testimonials`, `faq`, `gallery`, `cta`, `booking`, `contact`, `not_found`. Every section can set `tone` (`plain`, `tinted`, `accent`) and `hidden: true`. Text fields take light markdown: blank line between paragraphs, `- ` lists, `**bold**`, `[link](url)`.
+- **`content/<page>.json`** holds each page's `meta` (title, description) and an ordered list of `sections`. Each section has a `type`: `hero`, `page_title`, `text`, `cards`, `people`, `testimonials`, `faq`, `gallery`, `cta`, `booking`, `contact`, `events`, `stats`, `logos`, `newsletter`, `not_found`. Every section can set `tone` (`plain`, `tinted`, `accent`) and `hidden: true`. Text fields take light markdown: blank line between paragraphs, `- ` lists, `**bold**`, `[link](url)`.
 - **`scripts/build.mjs`** renders everything. It writes the head, header, sections and footer into each page between `<!-- cms:NAME:start -->` / `<!-- cms:NAME:end -->` markers, creates a page file from a blank shell if it doesn't exist, and generates `sitemap.xml`, `robots.txt` and `admin/config.yml`. Vercel runs it on every deploy. Run it locally after any change: `node scripts/build.mjs`.
 - Markup **outside** the markers is hand-editable and kept. Markup **inside** is overwritten, so change the renderer in `build.mjs`, not the HTML.
 - **`scripts/check.mjs`** checks placeholders, setup, alt text, missing images and colour contrast. Run `node scripts/check.mjs --launch` before going live; it must report 0 errors.
@@ -41,6 +41,7 @@ Decap CMS, configured by `build.mjs` from `site.json` (`cms.repo`, `cms.section_
 ## Niche rules
 
 - **Therapists and other health practices:** don't collect health information on the site. The contact form is for scheduling only (the preset adds a note saying so), and intake and booking link out to the practice's HIPAA-compliant system (SimplePractice, TherapyNotes, Jane, etc.). Include crisis information (988) on the contact page. Most counseling ethics codes bar soliciting client testimonials, so the therapist preset has none.
+- **Nonprofits and community groups (`community` preset):** schema type `NGO`. Donations link out to the organization's donation platform (Donorbox, Givebutter, PayPal Giving, Squarespace's donate page…); don't build payments. Only state 501(c)(3) status or an EIN the organization has confirmed. Events drop off automatically once their end date passes.
 - **Contractors:** show the license (e.g. Oregon CCB number) in `content/business.json` → `license`; state law often requires it on advertising.
 - Only use photos the client owns or has licensed for use on their own site. Stock photos from Wix or Squarespace are usually licensed only on that platform.
 

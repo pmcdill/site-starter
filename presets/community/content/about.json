@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "description": "[Mission, history and the people behind the organization.]"
+  },
+  "sections": [
+    {
+      "type": "page_title",
+      "eyebrow": "About",
+      "heading": "[About Organization name]",
+      "text": "[Mission statement.]",
+      "tone": "plain"
+    },
+    {
+      "type": "text",
+      "eyebrow": "Our story",
+      "heading": "[How we started]",
+      "body": "[Short history.]",
+      "image": "",
+      "image_alt": "",
+      "image_side": "right",
+      "tone": "plain"
+    },
+    {
+      "type": "people",
+      "eyebrow": "Board & staff",
+      "heading": "Who we are",
+      "items": [
+        {
+          "name": "[Name]",
+          "role": "[Role]",
+          "bio": "[Short bio.]",
+          "photo": "",
+          "photo_alt": ""
+        },
+        {
+          "name": "[Name]",
+          "role": "[Role]",
+          "bio": "[Short bio.]",
+          "photo": "",
+          "photo_alt": ""
+        },
+        {
+          "name": "[Name]",
+          "role": "[Role]",
+          "bio": "[Short bio.]",
+          "photo": "",
+          "photo_alt": ""
+        }
+      ],
+      "tone": "tinted"
+    }
+  ]
+}

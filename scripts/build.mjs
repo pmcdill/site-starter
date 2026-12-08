@@ -132,7 +132,7 @@ ${media}
     const items = (s.items || []).map((c) => `<article class="card">
 ${c.image ? img(c.image, c.image_alt, 'card-img') : ''}<h3 class="h3">${esc(c.title)}</h3>
 ${md(c.text)}
-${c.link && c.link.url ? `<a class="card-link" href="${esc(safeUrl(c.link.url))}"${linkAttrs(c.link.url)}>${esc(c.link.label || 'Learn more')}<span aria-hidden="true"> →</span></a>` : ''}
+${c.link && safeUrl(c.link.url) ? `<a class="card-link" href="${esc(safeUrl(c.link.url))}"${linkAttrs(c.link.url)}>${esc(c.link.label || 'Learn more')}<span aria-hidden="true"> →</span></a>` : ''}
 </article>`).join('\n');
     return `<section class="sec cards tone-${s.tone || 'plain'}" aria-labelledby="${id}">
 <div class="wrap">
@@ -250,6 +250,80 @@ ${f.note ? `<p class="form-note field-wide" id="f-note">${inline(f.note)}</p>\n`
 <div class="wrap${showForm ? ' contact-in' : ' narrow'}">
 <div>${head(s, id)}${s.text ? md(s.text) : ''}${info}</div>
 ${form}
+</div>
+</section>`;
+  },
+  events(s) {
+    const id = `s${++sectionCount}`;
+    const today = new Date().toISOString().slice(0, 10);
+    const fmt = (d) => { const x = new Date(`${d}T12:00:00Z`); return isNaN(x) ? esc(d) : x.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: x.getUTCFullYear() !== new Date().getUTCFullYear() ? 'numeric' : undefined, timeZone: 'UTC' }); };
+    // Past events are dropped at build time and hidden in the browser (js/site.js), so the list stays current between deploys.
+    const items = (s.items || []).filter((e) => e.title && e.date && (s.show_past || (e.end_date || e.date) >= today))
+      .sort((a, b) => (a.date < b.date ? -1 : 1)).map((e) => {
+        const x = new Date(`${e.date}T12:00:00Z`);
+        const badge = isNaN(x) ? '' : `<p class="event-date" aria-hidden="true"><span>${x.toLocaleDateString('en-US', { month: 'short', timeZone: 'UTC' })}</span><strong>${x.getUTCDate()}</strong></p>`;
+        const when = [fmt(e.date) + (e.end_date && e.end_date !== e.date ? ` – ${fmt(e.end_date)}` : ''), e.time].filter(Boolean).map(esc).join(' · ');
+        return `<li class="event"${s.show_past ? '' : ` data-end="${esc(e.end_date || e.date)}"`}>
+${badge}<div class="event-body">
+<h3 class="h3">${esc(e.title)}</h3>
+<p class="event-meta">${when}${e.location ? `<span class="event-loc">${esc(e.location)}</span>` : ''}</p>
+${e.text ? md(e.text) : ''}
+${e.link && safeUrl(e.link.url) ? `<a class="card-link" href="${esc(safeUrl(e.link.url))}"${linkAttrs(e.link.url)}>${esc(e.link.label || 'Details')}<span aria-hidden="true"> →</span></a>` : ''}
+</div>
+</li>`;
+      }).join('\n');
+    return `<section class="sec events tone-${s.tone || 'plain'}" aria-labelledby="${id}">
+<div class="wrap">
+<div class="sec-head">${head(s, id)}${s.intro ? md(s.intro) : ''}</div>
+<ul class="event-list" data-events>
+${items}
+</ul>
+<div class="events-empty"${items ? ' hidden' : ''}>${md(s.empty_text || 'Nothing scheduled right now. Check back soon.')}</div>
+</div>
+</section>`;
+  },
+  stats(s) {
+    const id = `s${++sectionCount}`;
+    const items = (s.items || []).filter((x) => x.number).map((x) => `<div class="stat"><dt>${esc(x.label)}</dt><dd>${esc(x.number)}</dd></div>`).join('\n');
+    return items ? `<section class="sec stats tone-${s.tone || 'plain'}" aria-labelledby="${id}">
+<div class="wrap">
+<div class="sec-head">${head(s, id) || `<h2 class="visually-hidden" id="${id}">By the numbers</h2>`}${s.intro ? md(s.intro) : ''}</div>
+<dl class="stat-grid" data-reveal>
+${items}
+</dl>
+</div>
+</section>` : '';
+  },
+  logos(s) {
+    const id = `s${++sectionCount}`;
+    const items = (s.items || []).filter((x) => x.name || x.image).map((x) => {
+      const inner = x.image ? img(x.image, x.name, 'logo-img') : `<span class="logo-name">${esc(x.name)}</span>`;
+      const href = safeUrl(x.url);
+      return `<li>${href ? `<a href="${esc(href)}"${linkAttrs(href)}>${inner}</a>` : inner}</li>`;
+    }).join('\n');
+    return `<section class="sec logos tone-${s.tone || 'plain'}" aria-labelledby="${id}">
+<div class="wrap">
+<div class="sec-head">${head(s, id)}${s.intro ? md(s.intro) : ''}</div>
+<ul class="logo-grid">
+${items}
+</ul>
+</div>
+</section>`;
+  },
+  newsletter(s) {
+    const id = `s${++sectionCount}`;
+    const action = safeUrl(s.form_action);
+    const body = action
+      ? `<form class="newsletter-form" action="${esc(action)}" method="POST" target="_blank">
+<label class="visually-hidden" for="nl-email-${id}">Email address</label>
+<input id="nl-email-${id}" type="email" name="${esc(s.email_field || 'email')}" autocomplete="email" placeholder="you@example.com" required>
+<button class="btn btn-primary" type="submit">${esc(s.button_label || 'Subscribe')}</button>
+</form>`
+      : `<div class="actions">${button(s.button)}</div>`;
+    return `<section class="sec newsletter tone-${s.tone || 'tinted'}" aria-labelledby="${id}">
+<div class="wrap newsletter-in" data-reveal>
+<div>${head(s, id)}${s.text ? md(s.text) : ''}</div>
+<div>${body}${s.note ? `<p class="form-note">${inline(s.note)}</p>` : ''}</div>
 </div>
 </section>`;
   },
@@ -414,6 +488,10 @@ const SECTION_FIELDS = [
   { name: 'cta', label: 'Call to action band', fields: [str('heading', 'Heading'), txt('text', 'Text'), link('button', 'Button'), link('secondary', 'Second button'), tone('accent')] },
   { name: 'booking', label: 'Booking', fields: [str('heading', 'Heading'), txt('text', 'Text', { hint: MD_HINT }), link('button', 'Booking button'), str('embed_url', 'Booking page to embed (optional)', { hint: 'Only if your booking tool provides an embeddable page.' }), tone()] },
   { name: 'contact', label: 'Contact details + form', fields: [str('eyebrow', 'Small label above heading'), str('heading', 'Heading'), txt('text', 'Text', { hint: MD_HINT }), { name: 'show_form', label: 'Show the contact form', widget: 'boolean', default: true, required: false }, { name: 'show_hours', label: 'Show the hours', widget: 'boolean', default: true, required: false }, { name: 'show_address', label: 'Show the address', widget: 'boolean', default: true, required: false }, str('map_embed_url', 'Google Maps embed link (optional)'), tone()] },
+  { name: 'events', label: 'Events', fields: [str('eyebrow', 'Small label above heading'), str('heading', 'Heading'), txt('intro', 'Intro text'), { name: 'items', label: 'Events', label_singular: 'event', widget: 'list', summary: '{{fields.date}}: {{fields.title}}', fields: [str('title', 'Event name', { required: true }), { name: 'date', label: 'Date', widget: 'datetime', time_format: false, date_format: 'MMM D, YYYY', format: 'YYYY-MM-DD', required: true }, { name: 'end_date', label: 'End date (multi-day events)', widget: 'datetime', time_format: false, date_format: 'MMM D, YYYY', format: 'YYYY-MM-DD', required: false }, str('time', 'Time, e.g. 9am–1pm'), str('location', 'Location'), txt('text', 'Description', { hint: MD_HINT }), link('link', 'Link (sign-up, details)')] }, txt('empty_text', 'Text when nothing is scheduled'), { name: 'show_past', label: 'Keep past events listed', widget: 'boolean', default: false, required: false }, tone()] },
+  { name: 'stats', label: 'Numbers / impact', fields: [str('eyebrow', 'Small label above heading'), str('heading', 'Heading'), txt('intro', 'Intro text'), { name: 'items', label: 'Numbers', label_singular: 'number', widget: 'list', summary: '{{fields.number}} {{fields.label}}', fields: [str('number', 'Number, e.g. 1,200+'), str('label', 'What it counts, e.g. bolts replaced')] }, tone()] },
+  { name: 'logos', label: 'Logos (sponsors, partners)', fields: [str('eyebrow', 'Small label above heading'), str('heading', 'Heading'), txt('intro', 'Intro text'), { name: 'items', label: 'Logos', label_singular: 'logo', widget: 'list', summary: '{{fields.name}}', fields: [str('name', 'Name', { required: true }), image('image', 'Logo image (optional: the name shows without one)'), str('url', 'Website')] }, tone()] },
+  { name: 'newsletter', label: 'Newsletter sign-up', fields: [str('heading', 'Heading'), txt('text', 'Text'), str('form_action', 'Sign-up form address', { hint: 'From Mailchimp, Buttondown etc. Leave empty to show a button instead.' }), str('email_field', 'Email field name', { hint: 'Mailchimp: EMAIL. Buttondown: email.' }), str('button_label', 'Button text'), link('button', 'Button (used when there is no form address)'), str('note', 'Small print'), tone('tinted')] },
   { name: 'not_found', label: '"Page not found" message', fields: [str('heading', 'Heading'), txt('text', 'Text'), str('button_label', 'Button text')] },
 ].map((t) => ({ ...t, widget: 'object', fields: [...t.fields, hide] }));
 

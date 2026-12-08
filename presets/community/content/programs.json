@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "description": "[The programs the organization runs.]"
+  },
+  "sections": [
+    {
+      "type": "page_title",
+      "eyebrow": "Programs",
+      "heading": "[What we do]",
+      "text": "",
+      "tone": "plain"
+    },
+    {
+      "type": "text",
+      "heading": "[Program one]",
+      "body": "[What it is, who it’s for, how to take part.]",
+      "image": "",
+      "image_alt": "",
+      "image_side": "right",
+      "tone": "plain"
+    },
+    {
+      "type": "text",
+      "heading": "[Program two]",
+      "body": "[What it is, who it’s for, how to take part.]",
+      "image": "",
+      "image_alt": "",
+      "image_side": "left",
+      "tone": "tinted"
+    },
+    {
+      "type": "faq",
+      "heading": "Questions",
+      "items": [
+        {
+          "question": "[Question]",
+          "answer": "[Answer]"
+        }
+      ],
+      "tone": "plain"
+    }
+  ]
+}

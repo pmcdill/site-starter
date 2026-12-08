@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "description": "[Ways to volunteer, donate and support the organization.]"
+  },
+  "sections": [
+    {
+      "type": "page_title",
+      "eyebrow": "Get involved",
+      "heading": "[Join us]",
+      "text": "",
+      "tone": "plain"
+    },
+    {
+      "type": "cards",
+      "heading": "",
+      "items": [
+        {
+          "title": "Volunteer",
+          "text": "[What volunteers do and how to sign up.]",
+          "link": {
+            "label": "Sign up",
+            "url": "/contact"
+          }
+        },
+        {
+          "title": "Donate",
+          "text": "[What a donation pays for.]",
+          "link": {
+            "label": "Give now",
+            "url": "[https://donation-page]"
+          }
+        },
+        {
+          "title": "[Become a member]",
+          "text": "[Membership details.]",
+          "link": {
+            "label": "Join",
+            "url": "[https://…]"
+          }
+        }
+      ],
+      "tone": "plain"
+    },
+    {
+      "type": "newsletter",
+      "heading": "Stay in the loop",
+      "text": "[News and events, about once a month.]",
+      "form_action": "",
+      "email_field": "email",
+      "button_label": "Subscribe",
+      "button": {
+        "label": "",
+        "url": ""
+      },
+      "note": "",
+      "tone": "tinted"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "[Organization name]",
+  "legal_name": "",
+  "tagline": "[What the organization does, in one line]",
+  "description": "[Organization name] [does what] for [whom] in [place].",
+  "url": "https://[example.org]",
+  "niche": "community",
+  "schema_type": "NGO",
+  "logo": "",
+  "favicon": "/assets/favicon.svg",
+  "apple_touch_icon": "",
+  "og_image": "",
+  "theme_color": "#faf7f2",
+  "fonts": {
+    "google_url": "https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap"
+  },
+  "header_cta": {
+    "label": "Donate",
+    "url": "/get-involved"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "file": "index.html",
+      "nav": "Home",
+      "content": "content/home.json"
+    },
+    {
+      "path": "/about",
+      "file": "about.html",
+      "nav": "About",
+      "content": "content/about.json"
+    },
+    {
+      "path": "/programs",
+      "file": "programs.html",
+      "nav": "Programs",
+      "content": "content/programs.json"
+    },
+    {
+      "path": "/events",
+      "file": "events.html",
+      "nav": "Events",
+      "content": "content/events.json"
+    },
+    {
+      "path": "/get-involved",
+      "file": "get-involved.html",
+      "nav": "Get involved",
+      "content": "content/get-involved.json"
+    },
+    {
+      "path": "/contact",
+      "file": "contact.html",
+      "nav": "Contact",
+      "content": "content/contact.json"
+    },
+    {
+      "path": "/404",
+      "file": "404.html",
+      "nav": "",
+      "content": "content/404.json",
+      "noindex": true,
+      "editable": false
+    }
+  ],
+  "form": {
+    "action": "",
+    "honeypot": "_gotcha",
+    "hidden": {
+      "_subject": "New message from the website"
+    },
+    "topics_label": "What’s this about?",
+    "topics": [
+      "Volunteering",
+      "Donating",
+      "Partnering",
+      "Something else"
+    ],
+    "note": "",
+    "success_message": "Thanks! We’ll get back to you soon.",
+    "submit_label": "Send message"
+  },
+  "cms": {
+    "repo": "pmcdill/[repo-name]",
+    "branch": "main",
+    "auth_base_url": "https://pmcdill-site-auth.vercel.app"
+  },
+  "credit": {
+    "label": "",
+    "url": ""
+  }
+}

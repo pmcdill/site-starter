@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "description": "[Upcoming events, workshops and volunteer days.]"
+  },
+  "sections": [
+    {
+      "type": "page_title",
+      "eyebrow": "Events",
+      "heading": "What’s coming up",
+      "text": "",
+      "tone": "plain"
+    },
+    {
+      "type": "events",
+      "heading": "",
+      "intro": "",
+      "items": [],
+      "empty_text": "Nothing on the calendar right now. Sign up for the newsletter to hear first.",
+      "tone": "plain"
+    },
+    {
+      "type": "newsletter",
+      "heading": "Get event news",
+      "text": "[One email a month, no spam.]",
+      "form_action": "",
+      "email_field": "email",
+      "button_label": "Subscribe",
+      "button": {
+        "label": "",
+        "url": ""
+      },
+      "note": "",
+      "tone": "tinted"
+    }
+  ]
+}

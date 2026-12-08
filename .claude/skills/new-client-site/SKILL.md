@@ -13,7 +13,7 @@ The output is a working preview site with the client's real content, a gap list 
 
 Get these from Paul's message; ask only for what's missing and can't be found:
 
-- Client business name and niche: `therapist` (or other health/wellness practice), `contractor` (trades), `office` (any other professional office).
+- Client business name and niche: `therapist` (or other health/wellness practice), `contractor` (trades), `office` (any other professional office), `community` (nonprofits, clubs, advocacy groups, event series).
 - Current website URL, if any.
 - Domain for the new site, and whether the client already owns it.
 - Brand assets Paul has (logo files, style guide, photos), and anything the client wants kept or dropped.
@@ -37,7 +37,7 @@ node .claude/skills/new-client-site/scripts/crawl_site.cjs https://client-site.c
 
 The crawler is also in this skill's own `scripts/` folder if you're running the installed skill outside a starter repo. It uses a real browser, so content built with JavaScript (Wix, Squarespace) comes through. It writes `_intake/content.md` (readable text per page, contact details, brand colours and fonts, logo candidates), `crawl.json`, `images.json`, `images/` and `shots/` (screenshots).
 
-If the shell can't reach the site (proxy or network refusal), don't retry with other shell tools. Instead read each page with WebFetch, or open it in a browser tool if WebFetch returns little text (a sign of a JavaScript-built site). Save what you find to `_intake/content.md` in the same layout. Images can then only come from the client or Paul.
+If the shell can't reach the site (proxy or network refusal), don't retry with other shell tools. Instead read each page with WebFetch, or open it in a browser tool if WebFetch returns little text (a sign of a JavaScript-built site). Save what you find to `_intake/content.md` in the same layout. WebFetch returns a summary rather than the exact wording, so ask it for every fact (names, numbers, dates, links, image URLs) and write the copy fresh from those facts; list every section under "Rewritten: needs client approval". Images can then only come from the client or Paul: list their URLs in the inventory so they can be downloaded later.
 
 Then read `content.md` and look at the screenshots of the homepage and every distinct page type.
 

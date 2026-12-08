@@ -1,0 +1,121 @@
+{
+  "meta": {},
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "[Central Oregon]",
+      "heading": "[The mission, in one strong sentence.]",
+      "text": "[Who you serve and what you do about it, in a sentence or two.]",
+      "image": "",
+      "image_alt": "",
+      "primary": {
+        "label": "Get involved",
+        "url": "/get-involved"
+      },
+      "secondary": {
+        "label": "What we do",
+        "url": "/programs"
+      },
+      "tone": "plain"
+    },
+    {
+      "type": "stats",
+      "heading": "",
+      "items": [
+        {
+          "number": "[000]",
+          "label": "[people served]"
+        },
+        {
+          "number": "[00]",
+          "label": "[volunteers]"
+        },
+        {
+          "number": "[0000]",
+          "label": "[year founded]"
+        }
+      ],
+      "tone": "plain"
+    },
+    {
+      "type": "cards",
+      "eyebrow": "What we do",
+      "heading": "[Our programs]",
+      "intro": "",
+      "items": [
+        {
+          "title": "[Program one]",
+          "text": "[One or two sentences.]",
+          "link": {
+            "label": "Learn more",
+            "url": "/programs"
+          }
+        },
+        {
+          "title": "[Program two]",
+          "text": "[One or two sentences.]",
+          "link": {
+            "label": "Learn more",
+            "url": "/programs"
+          }
+        },
+        {
+          "title": "[Program three]",
+          "text": "[One or two sentences.]",
+          "link": {
+            "label": "Learn more",
+            "url": "/programs"
+          }
+        }
+      ],
+      "tone": "tinted"
+    },
+    {
+      "type": "events",
+      "eyebrow": "Coming up",
+      "heading": "Upcoming events",
+      "intro": "",
+      "items": [],
+      "empty_text": "Nothing on the calendar right now. Sign up for the newsletter to hear first.",
+      "tone": "plain"
+    },
+    {
+      "type": "logos",
+      "eyebrow": "Thank you",
+      "heading": "Our supporters",
+      "intro": "",
+      "items": [
+        {
+          "name": "[Sponsor]",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "[Sponsor]",
+          "image": "",
+          "url": ""
+        },
+        {
+          "name": "[Sponsor]",
+          "image": "",
+          "url": ""
+        }
+      ],
+      "tone": "plain"
+    },
+    {
+      "type": "cta",
+      "heading": "[Help us keep going]",
+      "text": "[One line on what a donation does.]",
+      "button": {
+        "label": "Donate",
+        "url": "/get-involved"
+      },
+      "secondary": {
+        "label": "Volunteer",
+        "url": "/get-involved"
+      },
+      "tone": "accent"
+    }
+  ]
+}

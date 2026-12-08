@@ -1,0 +1,20 @@
+{
+  "phone": "",
+  "email": "[hello@example.org]",
+  "address": {
+    "street": "",
+    "city": "[Bend]",
+    "region": "[OR]",
+    "postal": ""
+  },
+  "service_area": "[Central Oregon]",
+  "license": "[A 501(c)(3) nonprofit · EIN 00-0000000]",
+  "booking_url": "",
+  "hours": [],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "[https://instagram.com/…]"
+    }
+  ]
+}

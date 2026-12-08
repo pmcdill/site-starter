@@ -1107,6 +1107,393 @@
                   "widget": "object"
                 },
                 {
+                  "name": "events",
+                  "label": "Events",
+                  "fields": [
+                    {
+                      "name": "eyebrow",
+                      "label": "Small label above heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "intro",
+                      "label": "Intro text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "items",
+                      "label": "Events",
+                      "label_singular": "event",
+                      "widget": "list",
+                      "summary": "{{fields.date}}: {{fields.title}}",
+                      "fields": [
+                        {
+                          "name": "title",
+                          "label": "Event name",
+                          "widget": "string",
+                          "required": true
+                        },
+                        {
+                          "name": "date",
+                          "label": "Date",
+                          "widget": "datetime",
+                          "time_format": false,
+                          "date_format": "MMM D, YYYY",
+                          "format": "YYYY-MM-DD",
+                          "required": true
+                        },
+                        {
+                          "name": "end_date",
+                          "label": "End date (multi-day events)",
+                          "widget": "datetime",
+                          "time_format": false,
+                          "date_format": "MMM D, YYYY",
+                          "format": "YYYY-MM-DD",
+                          "required": false
+                        },
+                        {
+                          "name": "time",
+                          "label": "Time, e.g. 9am–1pm",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "location",
+                          "label": "Location",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "text",
+                          "label": "Description",
+                          "widget": "text",
+                          "required": false,
+                          "hint": "Leave a blank line between paragraphs. **bold**, [link text](https://…) and lines starting with \"- \" for a list."
+                        },
+                        {
+                          "name": "link",
+                          "label": "Link (sign-up, details)",
+                          "widget": "object",
+                          "required": false,
+                          "collapsed": true,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Button text",
+                              "widget": "string",
+                              "required": false
+                            },
+                            {
+                              "name": "url",
+                              "label": "Link (page like /contact, or a full web address)",
+                              "widget": "string",
+                              "required": false
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "empty_text",
+                      "label": "Text when nothing is scheduled",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "show_past",
+                      "label": "Keep past events listed",
+                      "widget": "boolean",
+                      "default": false,
+                      "required": false
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "plain",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
+                  "name": "stats",
+                  "label": "Numbers / impact",
+                  "fields": [
+                    {
+                      "name": "eyebrow",
+                      "label": "Small label above heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "intro",
+                      "label": "Intro text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "items",
+                      "label": "Numbers",
+                      "label_singular": "number",
+                      "widget": "list",
+                      "summary": "{{fields.number}} {{fields.label}}",
+                      "fields": [
+                        {
+                          "name": "number",
+                          "label": "Number, e.g. 1,200+",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "label",
+                          "label": "What it counts, e.g. bolts replaced",
+                          "widget": "string",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "plain",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
+                  "name": "logos",
+                  "label": "Logos (sponsors, partners)",
+                  "fields": [
+                    {
+                      "name": "eyebrow",
+                      "label": "Small label above heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "intro",
+                      "label": "Intro text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "items",
+                      "label": "Logos",
+                      "label_singular": "logo",
+                      "widget": "list",
+                      "summary": "{{fields.name}}",
+                      "fields": [
+                        {
+                          "name": "name",
+                          "label": "Name",
+                          "widget": "string",
+                          "required": true
+                        },
+                        {
+                          "name": "image",
+                          "label": "Logo image (optional: the name shows without one)",
+                          "widget": "image",
+                          "required": false
+                        },
+                        {
+                          "name": "url",
+                          "label": "Website",
+                          "widget": "string",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "plain",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
+                  "name": "newsletter",
+                  "label": "Newsletter sign-up",
+                  "fields": [
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "text",
+                      "label": "Text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "form_action",
+                      "label": "Sign-up form address",
+                      "widget": "string",
+                      "required": false,
+                      "hint": "From Mailchimp, Buttondown etc. Leave empty to show a button instead."
+                    },
+                    {
+                      "name": "email_field",
+                      "label": "Email field name",
+                      "widget": "string",
+                      "required": false,
+                      "hint": "Mailchimp: EMAIL. Buttondown: email."
+                    },
+                    {
+                      "name": "button_label",
+                      "label": "Button text",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "button",
+                      "label": "Button (used when there is no form address)",
+                      "widget": "object",
+                      "required": false,
+                      "collapsed": true,
+                      "fields": [
+                        {
+                          "name": "label",
+                          "label": "Button text",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "url",
+                          "label": "Link (page like /contact, or a full web address)",
+                          "widget": "string",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "note",
+                      "label": "Small print",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "tinted",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
                   "name": "not_found",
                   "label": "\"Page not found\" message",
                   "fields": [
@@ -2077,6 +2464,393 @@
                       "widget": "select",
                       "required": false,
                       "default": "plain",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
+                  "name": "events",
+                  "label": "Events",
+                  "fields": [
+                    {
+                      "name": "eyebrow",
+                      "label": "Small label above heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "intro",
+                      "label": "Intro text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "items",
+                      "label": "Events",
+                      "label_singular": "event",
+                      "widget": "list",
+                      "summary": "{{fields.date}}: {{fields.title}}",
+                      "fields": [
+                        {
+                          "name": "title",
+                          "label": "Event name",
+                          "widget": "string",
+                          "required": true
+                        },
+                        {
+                          "name": "date",
+                          "label": "Date",
+                          "widget": "datetime",
+                          "time_format": false,
+                          "date_format": "MMM D, YYYY",
+                          "format": "YYYY-MM-DD",
+                          "required": true
+                        },
+                        {
+                          "name": "end_date",
+                          "label": "End date (multi-day events)",
+                          "widget": "datetime",
+                          "time_format": false,
+                          "date_format": "MMM D, YYYY",
+                          "format": "YYYY-MM-DD",
+                          "required": false
+                        },
+                        {
+                          "name": "time",
+                          "label": "Time, e.g. 9am–1pm",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "location",
+                          "label": "Location",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "text",
+                          "label": "Description",
+                          "widget": "text",
+                          "required": false,
+                          "hint": "Leave a blank line between paragraphs. **bold**, [link text](https://…) and lines starting with \"- \" for a list."
+                        },
+                        {
+                          "name": "link",
+                          "label": "Link (sign-up, details)",
+                          "widget": "object",
+                          "required": false,
+                          "collapsed": true,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Button text",
+                              "widget": "string",
+                              "required": false
+                            },
+                            {
+                              "name": "url",
+                              "label": "Link (page like /contact, or a full web address)",
+                              "widget": "string",
+                              "required": false
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "empty_text",
+                      "label": "Text when nothing is scheduled",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "show_past",
+                      "label": "Keep past events listed",
+                      "widget": "boolean",
+                      "default": false,
+                      "required": false
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "plain",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
+                  "name": "stats",
+                  "label": "Numbers / impact",
+                  "fields": [
+                    {
+                      "name": "eyebrow",
+                      "label": "Small label above heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "intro",
+                      "label": "Intro text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "items",
+                      "label": "Numbers",
+                      "label_singular": "number",
+                      "widget": "list",
+                      "summary": "{{fields.number}} {{fields.label}}",
+                      "fields": [
+                        {
+                          "name": "number",
+                          "label": "Number, e.g. 1,200+",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "label",
+                          "label": "What it counts, e.g. bolts replaced",
+                          "widget": "string",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "plain",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
+                  "name": "logos",
+                  "label": "Logos (sponsors, partners)",
+                  "fields": [
+                    {
+                      "name": "eyebrow",
+                      "label": "Small label above heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "intro",
+                      "label": "Intro text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "items",
+                      "label": "Logos",
+                      "label_singular": "logo",
+                      "widget": "list",
+                      "summary": "{{fields.name}}",
+                      "fields": [
+                        {
+                          "name": "name",
+                          "label": "Name",
+                          "widget": "string",
+                          "required": true
+                        },
+                        {
+                          "name": "image",
+                          "label": "Logo image (optional: the name shows without one)",
+                          "widget": "image",
+                          "required": false
+                        },
+                        {
+                          "name": "url",
+                          "label": "Website",
+                          "widget": "string",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "plain",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
+                  "name": "newsletter",
+                  "label": "Newsletter sign-up",
+                  "fields": [
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "text",
+                      "label": "Text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "form_action",
+                      "label": "Sign-up form address",
+                      "widget": "string",
+                      "required": false,
+                      "hint": "From Mailchimp, Buttondown etc. Leave empty to show a button instead."
+                    },
+                    {
+                      "name": "email_field",
+                      "label": "Email field name",
+                      "widget": "string",
+                      "required": false,
+                      "hint": "Mailchimp: EMAIL. Buttondown: email."
+                    },
+                    {
+                      "name": "button_label",
+                      "label": "Button text",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "button",
+                      "label": "Button (used when there is no form address)",
+                      "widget": "object",
+                      "required": false,
+                      "collapsed": true,
+                      "fields": [
+                        {
+                          "name": "label",
+                          "label": "Button text",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "url",
+                          "label": "Link (page like /contact, or a full web address)",
+                          "widget": "string",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "note",
+                      "label": "Small print",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "tinted",
                       "options": [
                         {
                           "label": "Plain",
@@ -3099,6 +3873,393 @@
                   "widget": "object"
                 },
                 {
+                  "name": "events",
+                  "label": "Events",
+                  "fields": [
+                    {
+                      "name": "eyebrow",
+                      "label": "Small label above heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "intro",
+                      "label": "Intro text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "items",
+                      "label": "Events",
+                      "label_singular": "event",
+                      "widget": "list",
+                      "summary": "{{fields.date}}: {{fields.title}}",
+                      "fields": [
+                        {
+                          "name": "title",
+                          "label": "Event name",
+                          "widget": "string",
+                          "required": true
+                        },
+                        {
+                          "name": "date",
+                          "label": "Date",
+                          "widget": "datetime",
+                          "time_format": false,
+                          "date_format": "MMM D, YYYY",
+                          "format": "YYYY-MM-DD",
+                          "required": true
+                        },
+                        {
+                          "name": "end_date",
+                          "label": "End date (multi-day events)",
+                          "widget": "datetime",
+                          "time_format": false,
+                          "date_format": "MMM D, YYYY",
+                          "format": "YYYY-MM-DD",
+                          "required": false
+                        },
+                        {
+                          "name": "time",
+                          "label": "Time, e.g. 9am–1pm",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "location",
+                          "label": "Location",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "text",
+                          "label": "Description",
+                          "widget": "text",
+                          "required": false,
+                          "hint": "Leave a blank line between paragraphs. **bold**, [link text](https://…) and lines starting with \"- \" for a list."
+                        },
+                        {
+                          "name": "link",
+                          "label": "Link (sign-up, details)",
+                          "widget": "object",
+                          "required": false,
+                          "collapsed": true,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Button text",
+                              "widget": "string",
+                              "required": false
+                            },
+                            {
+                              "name": "url",
+                              "label": "Link (page like /contact, or a full web address)",
+                              "widget": "string",
+                              "required": false
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "empty_text",
+                      "label": "Text when nothing is scheduled",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "show_past",
+                      "label": "Keep past events listed",
+                      "widget": "boolean",
+                      "default": false,
+                      "required": false
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "plain",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
+                  "name": "stats",
+                  "label": "Numbers / impact",
+                  "fields": [
+                    {
+                      "name": "eyebrow",
+                      "label": "Small label above heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "intro",
+                      "label": "Intro text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "items",
+                      "label": "Numbers",
+                      "label_singular": "number",
+                      "widget": "list",
+                      "summary": "{{fields.number}} {{fields.label}}",
+                      "fields": [
+                        {
+                          "name": "number",
+                          "label": "Number, e.g. 1,200+",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "label",
+                          "label": "What it counts, e.g. bolts replaced",
+                          "widget": "string",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "plain",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
+                  "name": "logos",
+                  "label": "Logos (sponsors, partners)",
+                  "fields": [
+                    {
+                      "name": "eyebrow",
+                      "label": "Small label above heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "intro",
+                      "label": "Intro text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "items",
+                      "label": "Logos",
+                      "label_singular": "logo",
+                      "widget": "list",
+                      "summary": "{{fields.name}}",
+                      "fields": [
+                        {
+                          "name": "name",
+                          "label": "Name",
+                          "widget": "string",
+                          "required": true
+                        },
+                        {
+                          "name": "image",
+                          "label": "Logo image (optional: the name shows without one)",
+                          "widget": "image",
+                          "required": false
+                        },
+                        {
+                          "name": "url",
+                          "label": "Website",
+                          "widget": "string",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "plain",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
+                  "name": "newsletter",
+                  "label": "Newsletter sign-up",
+                  "fields": [
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "text",
+                      "label": "Text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "form_action",
+                      "label": "Sign-up form address",
+                      "widget": "string",
+                      "required": false,
+                      "hint": "From Mailchimp, Buttondown etc. Leave empty to show a button instead."
+                    },
+                    {
+                      "name": "email_field",
+                      "label": "Email field name",
+                      "widget": "string",
+                      "required": false,
+                      "hint": "Mailchimp: EMAIL. Buttondown: email."
+                    },
+                    {
+                      "name": "button_label",
+                      "label": "Button text",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "button",
+                      "label": "Button (used when there is no form address)",
+                      "widget": "object",
+                      "required": false,
+                      "collapsed": true,
+                      "fields": [
+                        {
+                          "name": "label",
+                          "label": "Button text",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "url",
+                          "label": "Link (page like /contact, or a full web address)",
+                          "widget": "string",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "note",
+                      "label": "Small print",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "tinted",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
                   "name": "not_found",
                   "label": "\"Page not found\" message",
                   "fields": [
@@ -4069,6 +5230,393 @@
                       "widget": "select",
                       "required": false,
                       "default": "plain",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
+                  "name": "events",
+                  "label": "Events",
+                  "fields": [
+                    {
+                      "name": "eyebrow",
+                      "label": "Small label above heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "intro",
+                      "label": "Intro text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "items",
+                      "label": "Events",
+                      "label_singular": "event",
+                      "widget": "list",
+                      "summary": "{{fields.date}}: {{fields.title}}",
+                      "fields": [
+                        {
+                          "name": "title",
+                          "label": "Event name",
+                          "widget": "string",
+                          "required": true
+                        },
+                        {
+                          "name": "date",
+                          "label": "Date",
+                          "widget": "datetime",
+                          "time_format": false,
+                          "date_format": "MMM D, YYYY",
+                          "format": "YYYY-MM-DD",
+                          "required": true
+                        },
+                        {
+                          "name": "end_date",
+                          "label": "End date (multi-day events)",
+                          "widget": "datetime",
+                          "time_format": false,
+                          "date_format": "MMM D, YYYY",
+                          "format": "YYYY-MM-DD",
+                          "required": false
+                        },
+                        {
+                          "name": "time",
+                          "label": "Time, e.g. 9am–1pm",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "location",
+                          "label": "Location",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "text",
+                          "label": "Description",
+                          "widget": "text",
+                          "required": false,
+                          "hint": "Leave a blank line between paragraphs. **bold**, [link text](https://…) and lines starting with \"- \" for a list."
+                        },
+                        {
+                          "name": "link",
+                          "label": "Link (sign-up, details)",
+                          "widget": "object",
+                          "required": false,
+                          "collapsed": true,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Button text",
+                              "widget": "string",
+                              "required": false
+                            },
+                            {
+                              "name": "url",
+                              "label": "Link (page like /contact, or a full web address)",
+                              "widget": "string",
+                              "required": false
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "empty_text",
+                      "label": "Text when nothing is scheduled",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "show_past",
+                      "label": "Keep past events listed",
+                      "widget": "boolean",
+                      "default": false,
+                      "required": false
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "plain",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
+                  "name": "stats",
+                  "label": "Numbers / impact",
+                  "fields": [
+                    {
+                      "name": "eyebrow",
+                      "label": "Small label above heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "intro",
+                      "label": "Intro text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "items",
+                      "label": "Numbers",
+                      "label_singular": "number",
+                      "widget": "list",
+                      "summary": "{{fields.number}} {{fields.label}}",
+                      "fields": [
+                        {
+                          "name": "number",
+                          "label": "Number, e.g. 1,200+",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "label",
+                          "label": "What it counts, e.g. bolts replaced",
+                          "widget": "string",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "plain",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
+                  "name": "logos",
+                  "label": "Logos (sponsors, partners)",
+                  "fields": [
+                    {
+                      "name": "eyebrow",
+                      "label": "Small label above heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "intro",
+                      "label": "Intro text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "items",
+                      "label": "Logos",
+                      "label_singular": "logo",
+                      "widget": "list",
+                      "summary": "{{fields.name}}",
+                      "fields": [
+                        {
+                          "name": "name",
+                          "label": "Name",
+                          "widget": "string",
+                          "required": true
+                        },
+                        {
+                          "name": "image",
+                          "label": "Logo image (optional: the name shows without one)",
+                          "widget": "image",
+                          "required": false
+                        },
+                        {
+                          "name": "url",
+                          "label": "Website",
+                          "widget": "string",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "plain",
+                      "options": [
+                        {
+                          "label": "Plain",
+                          "value": "plain"
+                        },
+                        {
+                          "label": "Tinted",
+                          "value": "tinted"
+                        },
+                        {
+                          "label": "Accent colour",
+                          "value": "accent"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "required": false,
+                      "default": false
+                    }
+                  ],
+                  "widget": "object"
+                },
+                {
+                  "name": "newsletter",
+                  "label": "Newsletter sign-up",
+                  "fields": [
+                    {
+                      "name": "heading",
+                      "label": "Heading",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "text",
+                      "label": "Text",
+                      "widget": "text",
+                      "required": false
+                    },
+                    {
+                      "name": "form_action",
+                      "label": "Sign-up form address",
+                      "widget": "string",
+                      "required": false,
+                      "hint": "From Mailchimp, Buttondown etc. Leave empty to show a button instead."
+                    },
+                    {
+                      "name": "email_field",
+                      "label": "Email field name",
+                      "widget": "string",
+                      "required": false,
+                      "hint": "Mailchimp: EMAIL. Buttondown: email."
+                    },
+                    {
+                      "name": "button_label",
+                      "label": "Button text",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "button",
+                      "label": "Button (used when there is no form address)",
+                      "widget": "object",
+                      "required": false,
+                      "collapsed": true,
+                      "fields": [
+                        {
+                          "name": "label",
+                          "label": "Button text",
+                          "widget": "string",
+                          "required": false
+                        },
+                        {
+                          "name": "url",
+                          "label": "Link (page like /contact, or a full web address)",
+                          "widget": "string",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "note",
+                      "label": "Small print",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "tone",
+                      "label": "Background",
+                      "widget": "select",
+                      "required": false,
+                      "default": "tinted",
                       "options": [
                         {
                           "label": "Plain",

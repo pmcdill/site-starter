@@ -1,13 +1,13 @@
 # site-starter
 
-Starter for small-business websites: plain HTML/CSS/JS, a tiny build script, Vercel hosting and a Decap CMS editor for the client. Three niche presets: `therapist`, `contractor` and `office` (any professional office). The repo root is set up with the `office` preset so it previews as-is.
+Starter for small-business websites: plain HTML/CSS/JS, a tiny build script, Vercel hosting and a Decap CMS editor for the client. Four niche presets: `therapist`, `contractor`, `office` (any professional office) and `community` (nonprofits, clubs, event series). The repo root is set up with the `office` preset so it previews as-is.
 
 ## New client site
 
 The fastest path is the `new-client-site` skill, which pulls content from the client's current site, picks a preset, sets the brand and builds. By hand:
 
 1. Create the client repo from this one (GitHub → "Use this template"), and clone it.
-2. `node scripts/apply-preset.mjs therapist` (or `contractor`, `office`).
+2. `node scripts/apply-preset.mjs therapist` (or `contractor`, `office`, `community`).
 3. Fill in `site.json` (name, domain, form endpoint, `cms.repo`) and `content/`. Set brand colours and fonts in `css/tokens.css`.
 4. `node scripts/build.mjs`, preview with `npx serve .`
 5. `node scripts/check.mjs --launch` until it reports 0 errors.
